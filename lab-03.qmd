@@ -87,6 +87,7 @@ gitcreds::gitcreds_set()
 ```{r, echo=T, eval=F}
 #| label: create github repo
 usethis::use_github()
+
 ```
 
 # Exercise 2: Collaborating with GitHub
